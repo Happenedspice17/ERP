@@ -1,6 +1,6 @@
 # Reglas para Claude
 
-Español de México, directo y corto.
+Respuestas a Charles: español de México, directas y cortas. README y docs: completos y profesionales, para quien los lea.
 
 Avance (mayo 2024) del ERP de ventas del curso de POO, con PyQt6 y SQLite. La versión final vive en el repo `OOP` (`ERP/`). Proyecto archivado: solo mantenimiento.
 
